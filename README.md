@@ -107,6 +107,7 @@ Tools to host a session remotely
 ##### [D&D Beyond](https://www.dndbeyond.com/) - Official digital toolset for D&D, nice help to mount your character's sheet.
 ##### [Improved Initiative](http://www.improved-initiative.com/) - Combat planner and tracker with player and DM views, with conditions tracking and detailed creature info (great for use with tablets)
 ##### [Kobold Fight Club](http://kobold.club) - Encounter planner and runner. Focused on building balanced encounters.
+##### [Realmforge](https://realmforge.cto.site/create) - Free 5.5e (2024 rules) one-shot generator: choose party level, party size and theme to get a three-encounter adventure with read-aloud text, stat blocks and a battle map.
 
 ## GURPS 4e
 
