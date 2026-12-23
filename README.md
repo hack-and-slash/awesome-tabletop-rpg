@@ -96,6 +96,7 @@ Tools to host a session remotely
 #### Miscellaneous
 
 #### [RPG Cards](https://crobi.github.io/rpg-cards/generator/generate.html) - Fantasy card generator. Generate items, spells, monsters, characters, or NPCs.
+#### [Gameboardly Dice & Embeddable Widget](https://gameboardly.com/embed-dice) - Free, ad-free browser polyhedral dice rollers (D4–D100 with Web Crypto RNG), including dedicated D100 percentile and D&D 5e rollers plus embeddable iframes for Notion and campaign pages.
 #### [Tabletop Role-Playing Game Generators](https://www.rpggen.dev/) - Directory of websites that offer tools for generating content for tabletop RPGs.
 
 ## D&D 5e
